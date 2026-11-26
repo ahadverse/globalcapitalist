@@ -3,8 +3,7 @@
 **/dist/
 **/coverage/
 **/.vercel/
-**/.env
-**/.env.*
 !**/.env.example
 *.log
 PLAN.MD
+config.bat
